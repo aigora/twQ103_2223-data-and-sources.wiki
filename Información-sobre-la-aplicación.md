@@ -20,3 +20,5 @@ Los objetivos de nuestra aplicación son establecer un menú de opciones que per
       * Salir (vuelta al menú de opciones). 
 
 Por último, la opción 5. Fin del programa
+
+# Funciones 

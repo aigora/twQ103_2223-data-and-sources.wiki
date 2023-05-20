@@ -22,3 +22,5 @@ Los objetivos de nuestra aplicación son establecer un menú de opciones que per
 Por último, la opción 5. Fin del programa
 
 # Funciones 
+A continuación describimos algunas de las funciones principales del programa:
+

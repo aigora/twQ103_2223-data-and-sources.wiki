@@ -47,13 +47,15 @@ A continuación describimos algunas de las funciones principales del programa:
 
 Para poder desarrollar el apartado 4 del menú de opciones y continuar con el apartado 2 del menú inicial necesitaremos dos estructuras y tres funciones.
 
-**insertar foto**
+![imagen 3](https://github.com/aigora/twQ103_2223-data-and-sources/assets/101257820/9dbc54ec-322b-4ac7-a1ba-63e2fbfaa3ac)
+
 
 
 La estructura TFuente sirve para almacenar los datos de los distintos parámetros que tienen los ficheros. La estructura TCabecera es utilizada para almacenar los datos escritos, ya  que no se utilizarán para ninguna de las funciones porque no aportan valores sino que indican  los nombres que parámetros se miden en el fichero.
 
 
-**Insertar foto**
+![Imagen 4](https://github.com/aigora/twQ103_2223-data-and-sources/assets/101257820/a62ae665-e098-448b-8878-bd84b47497c7)
+
 
 Esta función se utiliza para calcular el promedio de los valores de las fuentes. En esta función se mide la turbidez para el resto de los parámetros será la misma a diferencia de que para el sumatorio será cada vez de un parámetro distinto.
 Al ser la media un valor con decimales y querer que nos devuelva un valor la función se declarará de tipo float. También declaramos una variable llamada “nombreFichero” que es de tipo char que nos permitirá utilizar esta función para cualquier tipo de fichero.
@@ -64,7 +66,8 @@ El condicional lo utilizamos para saber si el fichero está vacío. Y el bucle f
 
 Cerramos el archivo y devolvemos el valor de la media.
 
-**insertar foto**
+![imagen 5](https://github.com/aigora/twQ103_2223-data-and-sources/assets/101257820/457973a4-fc4e-4437-bde7-89f3d0d7da60)
+
 
 
 Esta función se utiliza para calcular el número de fuentes que son mejores para el consumo. En esta función se mide la turbidez, para el resto de los parámetros será la misma a diferencia de que para el sumatorio será cada vez de un parámetro distinto.

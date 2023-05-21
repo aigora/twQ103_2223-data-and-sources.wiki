@@ -94,20 +94,26 @@ La opción tres hace una comparación entre los contadores de los barrios para s
 
 Por último la opción cuatro hace que salgas del menú y vuelvas al menú inicial.
 
+
 <img width="280" alt="Imagen 7" src="https://github.com/aigora/twQ103_2223-data-and-sources/assets/101555103/6710015f-492f-4752-9cab-471bda7f6b8f">
+
 
 Esta función consiste en la lectura de los distintos ficheros utilizados durante el programa. Es de tipo entero ya que en caso de no existir el fichero nos devolvería al menú dependiendo de la opción en la que nos encontremos.
 
 Utilizamos la variable de tipo char “nombreFichero” para que se pueda utilizar la función las veces que sean necesarias pudiendo llamar así a cualquier fichero. La función primero abre el fichero y comprueba que no está vacío. Una vez hecha esta comprobación se declara una variable tipo char para que se almacenen los caracteres uno a uno y los imprima por pantalla. Por último se cierra el fichero.
 
 
+
 <img width="417" alt="Imagen 8" src="https://github.com/aigora/twQ103_2223-data-and-sources/assets/101555103/6756a546-d691-40ac-b8ad-ecffaf105130">
+
 
 
 En esta función es utilizada para comprobar que los datos introducidos previamente son correctos. La función te los muestra por pantalla y pregunta al usuario si son esos sus datos. Si son correctos continúa con el programa, en el caso de no serlo vuelve a llamar a la función de inicio de sesión (en la cual se pregunta por pantalla los datos al usuario y según se van introduciendo se imprimen en el fichero). Si no se introduce ninguna opción válida, la función te devuelve al menú.
 
 
+
 <img width="668" alt="Imagen 9" src="https://github.com/aigora/twQ103_2223-data-and-sources/assets/101555103/57aaa98f-eb72-453c-9aaa-3cea9aaf052d">
+
 
 Esta función sirve para imprimir los ficheros de las fuentes de los barrios por pantalla. Empieza preguntando qué fichero quiere ver. Una vez seleccionado el proceso es igual para todos los ficheros, primero se abre el fichero y se comprueba que no está vacío. 
 

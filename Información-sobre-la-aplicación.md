@@ -93,7 +93,7 @@ Por último la opción cuatro hace que salgas del menú y vuelvas al menú inici
 Hacer video
 
 
-#Conclusión
+# Conclusión
 Con la realización de este proyecto hemos podido desarrollar y ampliar los conocimientos de programación en lenguaje C adquiridos en clase. Además, ha sido muy satisfactorio poder aplicarlos en un programa funcional como es una aplicación utilizada en el mundo medioambiental y sostenible en el que vivimos. 
 
 

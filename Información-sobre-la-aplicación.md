@@ -78,7 +78,8 @@ Declaramos las estructuras y las variables necesarias y comenzamos con la apertu
 
 El condicional lo utilizamos para saber si el fichero está vacío. En el bucle for cada vez que encontramos un valor que está dentro del intervalo establecido se sumará uno al contador. Cerramos el fichero y devolvemos el contador.
 
-**Insertar foto**
+![imagen 6](https://github.com/aigora/twQ103_2223-data-and-sources/assets/101257820/ea56c17c-11f0-4848-ad08-80102dc8a1e3)
+
 
 Esta es la última función utilizada ya que se necesitan las dos primeras para llevar a cabo esta función. Será de tipo void porque no se necesita que devuelva ningún valor. Declaramos una variable de tipo int para guardar el valor de la opción que se desea realizar y también se utiliza un comando para poder escribir tildes.
 

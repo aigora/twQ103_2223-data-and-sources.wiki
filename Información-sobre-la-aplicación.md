@@ -94,8 +94,8 @@ La opción tres hace una comparación entre los contadores de los barrios para s
 Por último la opción cuatro hace que salgas del menú y vuelvas al menú inicial.
 
 # Tutorial para el uso de la aplicación
-Hacer video
 
+https://github.com/aigora/twQ103_2223-data-and-sources/assets/101127695/cec1daa9-226a-441b-9e24-1c39e05fac2b
 
 # Conclusión
 Con la realización de este proyecto hemos podido desarrollar y ampliar los conocimientos de programación en lenguaje C adquiridos en clase. Además, ha sido muy satisfactorio poder aplicarlos en un programa funcional como es una aplicación utilizada en el mundo medioambiental y sostenible en el que vivimos. 

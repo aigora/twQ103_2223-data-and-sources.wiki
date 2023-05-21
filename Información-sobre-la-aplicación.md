@@ -42,7 +42,7 @@ Menú de opciones que permita:
    5. Fin del programa.
 
 
-# Funciones 
+# Programación
 A continuación describimos algunas de las funciones principales del programa:
 
 Para poder desarrollar el apartado 4 del menú de opciones y continuar con el apartado 2 del menú inicial necesitaremos dos estructuras y tres funciones.
@@ -89,6 +89,12 @@ La opción tres hace una comparación entre los contadores de los barrios para s
 
 Por último la opción cuatro hace que salgas del menú y vuelvas al menú inicial.
 
+# Tutorial para el uso de la aplicación
+Hacer video
+
+
+#Conclusión
+Con la realización de este proyecto hemos podido desarrollar y ampliar los conocimientos de programación en lenguaje C adquiridos en clase. Además, ha sido muy satisfactorio poder aplicarlos en un programa funcional como es una aplicación utilizada en el mundo medioambiental y sostenible en el que vivimos. 
 
 
 
